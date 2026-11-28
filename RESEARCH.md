@@ -34,15 +34,17 @@ every run writes identical bytes.
 
 ## Verification done in the build session
 
-- `entry.png`: 1024×1024 px, PNG, RGB, **253,854 bytes** (limit 1,048,576).
-  SHA-256: `41117c185274f721cd3a28b2dc8509cc972abf667594862e7ecddb13fcb41e17`.
+- `entry.png`: 1024×1024 px, PNG, RGB, **253,626 bytes** (limit 1,048,576).
+  SHA-256: `fe803261d7bf237797507aeab0e4e42b9a42d2b04893b60b69693757be83d7ff`.
+  (Putaran 2: cerita 21 diganti — Prancis resesi −0,2%, INSEE 27 Nov 2026 —
+  menggantikan paket F-16 $621,9jt yang ternyata persetujuan 25 Nov.)
 - `main.py` run twice into two directories: both outputs byte-identical to
   each other and to `entry.png` (same SHA-256 above).
 - Main-text sizes measured in the rendered page: masthead date 58 px,
   numbers-strip values 38 px, lead headlines and lead bignums 35 px, feature
   bignums 35 px — each ≥ 10 px when the image is viewed 300 px across.
 - Contrast of every text/background pair on the page measured ≥ 4.5:1
-  (37 pairs checked, 0 failures). No section or card overflows its box.
+  (44 pairs checked, 0 failures). No section or card overflows its box.
 - Scaled views at 300 px and 390 px wide inspected: the date, the six
   numbers, the three lead headlines and the feature numbers stay legible.
 
@@ -70,7 +72,7 @@ every run writes identical bytes.
 | 18 | UNIFIL's last days in Lebanon | AP |
 | 19 | Zelenskyy urges US to press Putin | AP |
 | 20 | Baghdad: $100bn lost to oil smuggling; Kirkuk oil seized | The National, Shafaq News |
-| 21 | US approves $621.9m F-16 support package for Ukraine | Friday live reports (two outlets) |
+| 21 | France enters technical recession: Q3 GDP -0.2% (revised from -0.1%) | INSEE release 27 Nov 2026; Reuters (PARIS, 27 Nov), Le Monde 27 Nov |
 | 22 | 13 Niger National Guard soldiers killed | Africa Center (Niger defence ministry) |
 | 23 | Sudan military downs drone in South Kordofan | Sudan military, via live blog |
 | 24 | Cargo ship sinks off Cuba, 1 dead | Athena Glaux |

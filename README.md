@@ -12,7 +12,7 @@ One image summing up the world's news on Friday 27 November 2026: 40 stories ver
 python3 main.py
 ```
 
-Writes `entry.png` (1024×1024, 253,854 bytes) to `/output/entry.png` (`$MAKEFUN_OUTPUT_DIR` when set). Python 3.13, standard library only, no network. Two runs write byte-identical output.
+Writes `entry.png` (1024×1024, 253,626 bytes) to `/output/entry.png` (`$MAKEFUN_OUTPUT_DIR` when set). Python 3.13, standard library only, no network. Two runs write byte-identical output.
 
 ---
 
